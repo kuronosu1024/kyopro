@@ -2,7 +2,7 @@
 
 #include "modint.hpp"
 #include <vector>
-namespace nskr{
+namespace nosulib{
     template<typename mint>
     struct combination{
         vector<mint> fac;

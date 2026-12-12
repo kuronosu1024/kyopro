@@ -6,7 +6,7 @@
 #include <algorithm>
 using namespace std;
 
-namespace nskr{
+namespace nosulib{
 
     //nyaan氏の実装をかなり参考にした
     template <int id = 0>

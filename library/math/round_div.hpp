@@ -1,7 +1,7 @@
 #pragma once
 
 
-namespace nskr{
+namespace nosulib{
 
     int round_div(int a, int b){
         if(b<0){ a=-a;b=-b; }

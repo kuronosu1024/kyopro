@@ -5,7 +5,7 @@
 #include "../../library/datastructure/unionfind_with_potential.hpp"
 #include "../../library/math/modint.hpp"
 
-using namespace nskr;
+using namespace nosulib;
 
 using mint = modint<998244353>;
 
@@ -34,7 +34,7 @@ int main(void){
             else cout << x.second.val() << "\n";
         }else{
             int u,v,x;cin>>u>>v>>x;
-            bool a = uf.murge(u,v,x);
+            bool a = uf.merge(u,v,x);
             if(a) cout << "1\n";
             else cout << "0\n";
         }

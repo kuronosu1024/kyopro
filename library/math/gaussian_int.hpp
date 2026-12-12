@@ -4,7 +4,7 @@
 
 #include "round_div.hpp"
 
-namespace nskr{
+namespace nosulib{
     struct gint{
         int re, im;
 

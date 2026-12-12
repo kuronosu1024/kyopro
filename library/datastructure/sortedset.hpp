@@ -4,7 +4,7 @@
 #include <iterator>
 using namespace std;
 
-namespace nskr{
+namespace nosulib{
     
     template<typename T>
     struct sortedset{

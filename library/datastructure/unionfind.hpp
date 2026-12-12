@@ -5,7 +5,7 @@
 #include <algorithm>
 using namespace std;
 
-namespace nskr{
+namespace nosulib{
     
     struct unionfind{
         //unionfind - union by size, 経路圧縮

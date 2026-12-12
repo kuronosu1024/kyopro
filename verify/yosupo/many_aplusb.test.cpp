@@ -3,7 +3,7 @@
 #include "../../library/template/template.hpp"
 #include "../../library/function/fastIO.hpp"
 
-using namespace nskr;
+using namespace nosulib;
 int main(void){
     int t = fIn.nextNum();
     int i;

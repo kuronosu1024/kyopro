@@ -3,7 +3,7 @@
 #include "../../library/template/template.hpp"
 #include "../../library/datastructure/sortedset.hpp"
 
-using namespace nskr;
+using namespace nosulib;
 int main(void){
     cin.tie(nullptr);
     ios::sync_with_stdio(false);

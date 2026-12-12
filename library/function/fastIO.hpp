@@ -6,7 +6,7 @@
 #include <string.h>
 
 
-namespace nskr{
+namespace nosulib{
     using ll = long long;
     using lll = __int128;
     // 参考 https://trap.jp/post/2887/
@@ -73,45 +73,12 @@ namespace nskr{
         }
 
         int getlen(lll x){
-            if (x < p10(1)) return 1;
-            if (x < p10(2)) return 2;
-            if (x < p10(3)) return 3;
-            if (x < p10(4)) return 4;
-            if (x < p10(5)) return 5;
-            if (x < p10(6)) return 6;
-            if (x < p10(7)) return 7;
-            if (x < p10(8)) return 8;
-            if (x < p10(9)) return 9;
-            if (x < p10(10)) return 10;
-            if (x < p10(11)) return 11;
-            if (x < p10(12)) return 12;
-            if (x < p10(13)) return 13;
-            if (x < p10(14)) return 14;
-            if (x < p10(15)) return 15;
-            if (x < p10(16)) return 16;
-            if (x < p10(17)) return 17;
-            if (x < p10(18)) return 18;
-            if (x < p10(19)) return 19;
-            if (x < p10(20)) return 20;
-            if (x < p10(21)) return 21;
-            if (x < p10(22)) return 22;
-            if (x < p10(23)) return 23;
-            if (x < p10(24)) return 24;
-            if (x < p10(25)) return 25;
-            if (x < p10(26)) return 26;
-            if (x < p10(27)) return 27;
-            if (x < p10(28)) return 28;
-            if (x < p10(29)) return 29;
-            if (x < p10(30)) return 30;
-            if (x < p10(31)) return 31;
-            if (x < p10(32)) return 32;
-            if (x < p10(33)) return 33;
-            if (x < p10(34)) return 34;
-            if (x < p10(35)) return 35;
-            if (x < p10(36)) return 36;
-            if (x < p10(37)) return 37;
-            if (x < p10(38)) return 38;
-            return 39;
+            lll r = 10; int i;
+            for(i=1;i<39;i++){
+                if(x < r) break;
+                r*=10;
+            }
+            return i;
         }
 
 
@@ -132,6 +99,10 @@ namespace nskr{
                 x /= 10;
             }
             *--p = x + '0';
+        }
+
+        void printChar(char c){
+            *pos++ = c;
         }
     } fOut;
 }

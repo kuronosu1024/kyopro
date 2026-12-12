@@ -3,7 +3,7 @@
 #include "gcd.hpp"
 #include "round_div.hpp"
 
-namespace nskr{
+namespace nosulib{
     struct v2int{ //int型2次元ベクトル
         int x,y;
 
@@ -75,5 +75,5 @@ namespace nskr{
 
 
 /**
- * @brief 平面ベクトル(幾何用)
+ * @brief 平面ベクトル(幾何用) 未完成
  */

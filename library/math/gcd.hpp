@@ -4,7 +4,7 @@
 #include <algorithm>
 #include <functional>
 
-namespace nskr{
+namespace nosulib{
     uint64_t binary_gcd(uint64_t a, uint64_t b){
         if(a*b==0) return a+b;
 

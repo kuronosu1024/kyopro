@@ -4,7 +4,7 @@
 #include "../../library/math/gaussian_int.hpp"
 #include "../../library/math/gcd.hpp"
 
-using namespace nskr;
+using namespace nosulib;
 int main(void){
     
     cin.tie(nullptr);

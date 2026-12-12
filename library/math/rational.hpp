@@ -2,7 +2,7 @@
 
 #include "gcd.hpp"
 
-namespace nskr{
+namespace nosulib{
 
     struct rint{
         int num,den;

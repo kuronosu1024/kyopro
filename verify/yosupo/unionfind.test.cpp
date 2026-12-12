@@ -4,7 +4,7 @@
 
 #include "../../library/datastructure/unionfind.hpp"
 
-using namespace nskr;
+using namespace nosulib;
 int main(void){
     cin.tie(nullptr);
     ios::sync_with_stdio(false);
